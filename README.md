@@ -1,9 +1,9 @@
-# [DIRECT DOWNLOAD](https://github.com/oJumpy/Black-Ops-3-Zombies-EE-AutoSplitter/releases/download/v010/boiii-vanilla-ee-master_v010.asl)
+# [DIRECT DOWNLOAD v011](https://github.com/oJumpy/Black-Ops-3-Zombies-EE-AutoSplitter/releases/download/v011/boiii-vanilla-ee-master_v011.asl)
 
 # Black-Ops-3-Zombies-EE-AutoSplitter
 
 > [!TIP]
-> **Enable Automatic Script Updates (Optional):**
+> **Enable Automatic ASL Script Updates (Optional):**
 > 
 > 1. Install the [LiveSplit.ASLUpdater](https://github.com/oJumpy/LiveSplit.ASLUpdater) component ([`Direct Download LiveSplit.ASLUpdater.dll`](https://github.com/oJumpy/LiveSplit.ASLUpdater/releases/latest/download/LiveSplit.ASLUpdater.dll)) into your LiveSplit `Components` folder.
 > 2. Open LiveSplit -> **Edit Layout** -> Click `+` -> **Other** -> **ASL Updater**.
@@ -21,7 +21,7 @@
    <img width="171" height="408" alt="image" src="https://github.com/user-attachments/assets/6c73bba6-de80-47d0-baf6-23e54746fb8e" />
    <img width="546" height="352" alt="image" src="https://github.com/user-attachments/assets/a2646ab6-2bc3-42c2-aaff-b701996d242b" />
 
-4. Right Click LiveSplit → Compare Against → Select `Game Time`, Look down to where it says: *Best Segments*, *Average Segments*...
+4. Right Click LiveSplit → Compare Against → Select `Game Time`
 
 
 ## Options
@@ -29,6 +29,7 @@
 | Mode | Description |
 |------|------|
 | Super Easter Egg | Shadows of Evil → The Giant → Der Eisendrache → Zetsubou no Shima → Gorod Krovi → Revelations |
+| Reverse Super Easter Egg | Revelations → Gorod Krovi → Zetsubou no Shima → Der Eisendrache → The Giant → Shadows of Evil |
 | Vanilla Splits | Individual splits without requiring a mod |
 | SpeedRun Mod Splits | Uses same trigger from the SpeedRun Mod |
 
